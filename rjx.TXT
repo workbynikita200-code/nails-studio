@@ -1,0 +1,122 @@
+<div class="about-image" aria-label="Робоче місце майстра"></div>
+      <div class="about-content">
+        <span class="eyebrow">Про майстра</span>
+        <h2>Краса починається з турботи</h2>
+        <p>Я Анастасія, майстер манікюру. Створюю акуратний та естетичний манікюр, приділяючи особливу увагу комфорту, чистоті та безпеці кожної процедури.</p>
+
+        <div class="features">
+          <div class="feature">
+            <div class="feature-icon">✓</div>
+            <div>
+              <h3>Стерилізація інструментів</h3>
+              <p>Інструменти проходять повний цикл обробки та зберігаються у крафт-пакетах.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">♡</div>
+            <div>
+              <h3>Одноразові матеріали</h3>
+              <p>Одноразові пилочки, бафи та інші витратні матеріали використовуються індивідуально.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">✦</div>
+            <div>
+              <h3>Увага до деталей</h3>
+              <p>Підбираю форму, довжину та дизайн відповідно до ваших побажань.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="price">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Вартість</span>
+        <h2>Прайс-лист</h2>
+        <p>Актуальні ціни на основні послуги. Остаточна вартість дизайну може залежати від складності.</p>
+      </div>
+
+      <div class="price-grid">
+        <div class="price-card">
+          <div class="price-number">01</div>
+          <h3>Комплексний манікюр з покриттям</h3>
+          <div class="price">650 <span>грн</span></div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-number">02</div>
+          <h3>Гігієнічний манікюр</h3>
+          <div class="price">350 <span>грн</span></div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-number">03</div>
+          <h3>Нарощування нігтів</h3>
+          <div class="price">900 <span>грн</span></div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-number">04</div>
+          <h3>Дизайн нігтів</h3>
+          <div class="price">від 50 <span>грн</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Мої роботи</span>
+        <h2>Галерея</h2>
+        <p>Приклади манікюру, який можна зробити у мене.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2>Готові до красивого манікюру?</h2>
+        <p>Напишіть мені у зручному месенджері, щоб обрати послугу та вільний час.</p>
+
+        <div class="contact-info">
+          <span>📍 Дніпро, район приднік </span>
+          <span>🕐 Пн–Сб, 10:00–19:00</span>
+        </div>
+
+        <div class="contact-buttons">
+          <a href="https://t.me/@Lena_010922"
+class="contact-button" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://wa.me/380000000000" class="contact-button" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="viber://chat?number=%2B380000000000" class="contact-button">Viber</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Олена  Nail Studio · Манікюр з турботою про вас
+  </div>
+</footer>
+
+</body>
+</html>
