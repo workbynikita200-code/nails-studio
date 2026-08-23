@@ -1,33 +1,48 @@
-<div class="about-image" aria-label="Робоче місце майстра"></div>
-      <div class="about-content">
+ com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&q=85"); }
+    .gallery-item:nth-child(4) { background-image: url("https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=600&q=85"); }
+    .contact-box { padding: 50px 20px; border-radius: 30px; background: #E0A9AF; color: #fff; text-align: center; }
+    .contact-buttons { display: flex; justify-content: center; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+    .contact-button { background: #fff; color: #A96F77; border-color: #fff; }
+    footer { padding: 20px 0; border-top: 1px solid #F0DDDF; color: #888; font-size: 12px; text-align: center; }
+    @media (max-width: 768px) {
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 32px; }
+      .hero-image, .about-image { height: 280px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <a href="#" class="logo">Nail Studio <span>•</span> Манікюр</a>
+    <a href="#contact" class="header-button">Записатися</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Манікюр у затишній атмосфері</span>
+        <h1>Естетичний та <span>безпечний</span> манікюр</h1>
+        <p>Дбайливий догляд за нігтями, акуратне покриття та красивий дизайн у спокійній атмосфері.</p>
+        <a href="#contact" class="hero-button">Записатися</a>
+      </div>
+      <div class="hero-image"></div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container about-grid">
+      <div class="about-image"></div>
+      <div>
         <span class="eyebrow">Про майстра</span>
         <h2>Краса починається з турботи</h2>
-        <p>Я Анастасія, майстер манікюру. Створюю акуратний та естетичний манікюр, приділяючи особливу увагу комфорту, чистоті та безпеці кожної процедури.</p>
-
+        <p>Створюю акуратний та естетичний манікюр, приділяючи особливу увагу комфорту, чистоті та безпеці.</p>
         <div class="features">
-          <div class="feature">
-            <div class="feature-icon">✓</div>
-            <div>
-              <h3>Стерилізація інструментів</h3>
-              <p>Інструменти проходять повний цикл обробки та зберігаються у крафт-пакетах.</p>
-            </div>
-          </div>
-
-          <div class="feature">
-            <div class="feature-icon">♡</div>
-            <div>
-              <h3>Одноразові матеріали</h3>
-              <p>Одноразові пилочки, бафи та інші витратні матеріали використовуються індивідуально.</p>
-            </div>
-          </div>
-
-          <div class="feature">
-            <div class="feature-icon">✦</div>
-            <div>
-              <h3>Увага до деталей</h3>
-              <p>Підбираю форму, довжину та дизайн відповідно до ваших побажань.</p>
-            </div>
-          </div>
+          <div class="feature"><div class="feature-icon">✓</div><div><b>Стерилізація</b><br><small>Повний цикл обробки у крафт-пакетах.</small></div></div>
+          <div class="feature"><div class="feature-icon">♡</div><div><b>Одноразові матеріали</b><br><small>Пилочки та бафи використовуються індивідуально.</small></div></div>
         </div>
       </div>
     </div>
@@ -38,50 +53,20 @@
       <div class="section-heading">
         <span class="eyebrow">Вартість</span>
         <h2>Прайс-лист</h2>
-        <p>Актуальні ціни на основні послуги. Остаточна вартість дизайну може залежати від складності.</p>
       </div>
-
       <div class="price-grid">
-        <div class="price-card">
-          <div class="price-number">01</div>
-          <h3>Комплексний манікюр з покриттям</h3>
-          <div class="price">650 <span>грн</span></div>
-        </div>
-
-        <div class="price-card">
-          <div class="price-number">02</div>
-          <h3>Гігієнічний манікюр</h3>
-          <div class="price">350 <span>грн</span></div>
-        </div>
-
-        <div class="price-card">
-          <div class="price-number">03</div>
-          <h3>Нарощування нігтів</h3>
-          <div class="price">900 <span>грн</span></div>
-        </div>
-
-        <div class="price-card">
-          <div class="price-number">04</div>
-          <h3>Дизайн нігтів</h3>
-          <div class="price">від 50 <span>грн</span></div>
-        </div>
+        <div class="price-card"><h3>Манікюр з покриттям</h3><div class="price">650 грн</div></div>
+        <div class="price-card"><h3>Гігієнічний манікюр</h3><div class="price">350 грн</div></div>
+        <div class="price-card"><h3>Нарощування нігтів</h3><div class="price">900 грн</div></div>
+        <div class="price-card"><h3>Дизайн нігтів</h3><div class="price">від 50 грн</div></div>
       </div>
     </div>
   </section>
 
   <section class="gallery">
     <div class="container">
-      <div class="section-heading">
-        <span class="eyebrow">Мої роботи</span>
-        <h2>Галерея</h2>
-        <p>Приклади манікюру, який можна зробити у мене.</p>
-      </div>
-
+      <div class="section-heading"><span class="eyebrow">Мої роботи</span><h2>Галерея</h2></div>
       <div class="gallery-grid">
-        <div class="gallery-item"></div>
-        <div class="gallery-item"></div>
-        <div class="gallery-item"></div>
-        <div class="gallery-item"></div>
         <div class="gallery-item"></div>
         <div class="gallery-item"></div>
         <div class="gallery-item"></div>
@@ -90,21 +75,14 @@
     </div>
   </section>
 
-  <section class="contact-section" id="contact">
+  <section id="contact">
     <div class="container">
       <div class="contact-box">
         <h2>Готові до красивого манікюру?</h2>
-        <p>Напишіть мені у зручному месенджері, щоб обрати послугу та вільний час.</p>
-
-        <div class="contact-info">
-          <span>📍 Дніпро, район приднік </span>
-          <span>🕐 Пн–Сб, 10:00–19:00</span>
-        </div>
-
+        <p>Напишіть у зручному месенджері для запису</p>
         <div class="contact-buttons">
-          <a href="https://t.me/@Lena_010922"
-class="contact-button" target="_blank" rel="noopener noreferrer">Telegram</a>
-          <a href="https://wa.me/380000000000" class="contact-button" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://t.me/your_username" class="contact-button" target="_blank">Telegram</a>
+          <a href="https://wa.me/380000000000" class="contact-button" target="_blank">WhatsApp</a>
           <a href="viber://chat?number=%2B380000000000" class="contact-button">Viber</a>
         </div>
       </div>
@@ -113,9 +91,7 @@ class="contact-button" target="_blank" rel="noopener noreferrer">Telegram</a>
 </main>
 
 <footer>
-  <div class="container">
-    © 2026 Олена  Nail Studio · Манікюр з турботою про вас
-  </div>
+  <div class="container">© Nail Studio · Манікюр з турботою про вас</div>
 </footer>
 
 </body>
